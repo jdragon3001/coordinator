@@ -17,6 +17,8 @@ A simple application that displays a red crosshair on your screen which you can 
 - Python 3.8+
 - PyQt5 or PyQt6
 
+Recommended: Conda with Python 3.11 for best compatibility with current requirements.
+
 ## Installation
 
 1. Clone this repository:
@@ -25,8 +27,10 @@ A simple application that displays a red crosshair on your screen which you can 
    cd screen-coords
    ```
 
-2. Install required dependencies:
+2. (Recommended) Create and activate a conda environment, then install dependencies:
    ```
+   conda create -n coordinator python=3.11 -y
+   conda activate coordinator
    pip install -r requirements.txt
    ```
 
@@ -46,6 +50,15 @@ python main.py
 - Press F11 to quickly toggle the grid visibility
 - Press ESC to exit the application
 - Both the crosshair and grid allow click-through, so you can interact with applications underneath them
+
+## Build (Windows)
+
+Using PyInstaller (optional):
+
+```
+pip install pyinstaller
+pyinstaller --noconfirm --onefile --windowed --name ScreenCoords --icon assets/icon.ico main.py
+```
 
 ## License
 
