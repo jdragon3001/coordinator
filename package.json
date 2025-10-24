@@ -1,0 +1,73 @@
+{
+  "name": "screen-coords",
+  "version": "1.0.0",
+  "description": "A screen coordinate tracking app with crosshair, grid overlay, and measurement tools",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder --win --x64",
+    "build:portable": "electron-builder --win portable --x64",
+    "build:installer": "electron-builder --win nsis --x64",
+    "build:all": "electron-builder -mwl",
+    "pack": "electron-builder --dir",
+    "clean": "rimraf dist"
+  },
+  "keywords": [
+    "coordinates",
+    "screen",
+    "crosshair",
+    "grid",
+    "overlay",
+    "measurement"
+  ],
+  "author": "Jack",
+  "license": "MIT",
+  "homepage": "https://github.com/jdragon3001/coordinator",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jdragon3001/coordinator.git"
+  },
+  "devDependencies": {
+    "electron": "^27.0.0",
+    "electron-builder": "^24.6.4",
+    "electron-packager": "^17.1.2"
+  },
+  "dependencies": {
+    "electron-localshortcut": "^3.2.1"
+  },
+  "build": {
+    "appId": "com.screencoords.app",
+    "productName": "Screen Coords",
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+      "main.js",
+      "src/**/*",
+      "package.json"
+    ],
+    "win": {
+      "target": [
+        {
+          "target": "nsis",
+          "arch": ["x64"]
+        },
+        {
+          "target": "portable",
+          "arch": ["x64"]
+        }
+      ],
+      "sign": null
+    },
+    "mac": {
+      "target": "dmg",
+      "icon": "assets/icon.icns"
+    },
+    "linux": {
+      "target": ["AppImage", "deb"],
+      "category": "Utility"
+    }
+  }
+}
+
+

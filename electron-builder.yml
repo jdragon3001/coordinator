@@ -1,0 +1,58 @@
+appId: com.screencoords.app
+productName: Screen Coords
+copyright: Copyright © 2025
+directories:
+  output: dist
+  buildResources: assets
+files:
+  - main.js
+  - src/**/*
+  - package.json
+  - node_modules/**/*
+asar: true
+compression: maximum
+
+win:
+  target:
+    - target: nsis
+      arch:
+        - x64
+    - target: portable
+      arch:
+        - x64
+  # icon: assets/icon.ico  # Commented out - will use default Electron icon
+  artifactName: ${productName}-${version}-${arch}.${ext}
+
+nsis:
+  oneClick: false
+  allowToChangeInstallationDirectory: true
+  deleteAppDataOnUninstall: true
+  shortcutName: Screen Coords
+  createDesktopShortcut: always
+  createStartMenuShortcut: true
+
+portable:
+  artifactName: ${productName}-${version}-portable.${ext}
+
+mac:
+  target:
+    - dmg
+    - zip
+  icon: assets/icon.icns
+  category: public.app-category.utilities
+  artifactName: ${productName}-${version}-${arch}.${ext}
+
+linux:
+  target:
+    - AppImage
+    - deb
+    - rpm
+  icon: assets/icon.png
+  category: Utility
+  artifactName: ${productName}-${version}-${arch}.${ext}
+
+publish:
+  provider: github
+  releaseType: release
+
+

@@ -1,0 +1,15 @@
+analysis/
+nextsteps/
+dist/
+node_modules/
+.git/
+__pycache__/
+*.pyc
+*.py
+requirements.txt
+DEPRECATED.txt
+PROBLEM_LOG.txt
+.gitignore
+
+
+
