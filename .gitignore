@@ -47,3 +47,13 @@ Thumbs.db
 *.conda
 
 
+
+# Never re-add
+*.lnk
+DEPRECATED.txt
+PROBLEM_LOG.txt
+STRUCTURE.md
+cmds.md
+ELECTRON-MIGRATION-COMPLETE.md
+nextsteps/
+analysis/

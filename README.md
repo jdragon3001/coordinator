@@ -1,6 +1,8 @@
 # Screen Coords
 
-A desktop application that displays a crosshair overlay on your screen for tracking pixel coordinates. Built with Electron for easy distribution across Windows, macOS, and Linux.
+A desktop application that displays a crosshair overlay on your screen for tracking pixel coordinates. Built with Electron.
+
+**Status:** working prototype. The Windows build is the one that has been built and used; macOS and Linux configs are included but untested. No pre-built releases yet. A legacy Python/Tk version is kept in the repo (`main.py`, `crosshair_overlay.py`).
 
 ## Features
 
@@ -18,7 +20,7 @@ A desktop application that displays a crosshair overlay on your screen for track
 
 ### For Users (Download Binaries)
 
-**Coming Soon**: Download pre-built binaries from the [Releases](https://github.com/jdragon3001/coordinator/releases) page.
+No pre-built binaries are published yet; build from source below.
 
 - **Windows**: `.exe` installer or portable `.exe`
 - **macOS**: `.dmg` installer
@@ -29,7 +31,7 @@ A desktop application that displays a crosshair overlay on your screen for track
 1. **Clone the repository**:
    ```bash
    git clone https://github.com/jdragon3001/coordinator.git
-   cd screen-coords
+   cd coordinator
    ```
 
 2. **Install Node.js dependencies**:
@@ -81,7 +83,7 @@ A desktop application that displays a crosshair overlay on your screen for track
 ### Project Structure
 
 ```
-screen-coords/
+coordinator/
 ├── main.js                 # Electron main process
 ├── src/
 │   ├── control-panel.html  # Control panel UI

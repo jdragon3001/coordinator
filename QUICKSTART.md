@@ -23,7 +23,7 @@
 ```bash
 # 1. Clone or download the repository
 git clone https://github.com/jdragon3001/coordinator.git
-cd screen-coords
+cd coordinator
 
 # 2. Install dependencies (this will take a minute)
 npm install
@@ -52,7 +52,7 @@ npm run build
 ### Project Structure Quick Reference
 
 ```
-screen-coords/
+coordinator/
 ├── main.js              # Electron main process (window management)
 ├── src/
 │   ├── control-panel.*  # Control panel UI and logic
